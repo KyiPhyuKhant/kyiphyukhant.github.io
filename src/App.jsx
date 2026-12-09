@@ -17,10 +17,10 @@ const navItems = [
 ];
 
 const experiences = [
-  ['Senior Full-Stack Web Developer', 'Numinix', 'https://numinix.com/', 'Jan 2025 - Present', 'Vancouver, Canada'],
-  ['Full Stack Developer', 'UrbanFlowers and Tabacfree', 'https://www.urbanflowers.co.th/', 'Dec 2023 - Sep 2024', 'Bangkok, Thailand'],
-  ['Web App Developer', 'Unicomi', 'https://www.unicomi.com/', 'Nov 2021 - Dec 2023', 'Singapore'],
-  ['Backend Developer', 'ERA Myanmar', 'https://eramyanmar.com/', 'Jun 2019 - Oct 2021', 'Yangon, Myanmar'],
+  ['Senior Full-Stack Web Developer', 'Numinix', 'https://numinix.com/', 'Jan 2025 - Oct 2026', 'Vancouver, Canada · Remote'],
+  ['Full Stack Developer', 'UrbanFlowers and Tabacfree', 'https://www.urbanflowers.co.th/', 'Dec 2023 - Sep 2024', 'Bangkok, Thailand · Onsite'],
+  ['Web App Developer', 'Unicomi', 'https://www.unicomi.com/', 'Nov 2021 - Dec 2023', 'Singapore · Remote'],
+  ['Web App Developer', 'ERA Myanmar', 'https://eramyanmar.com/', 'Jun 2019 - Oct 2021', 'Yangon, Myanmar'],
   ['Web App Developer', 'ETIQA', 'https://www.etiqa.com.sg/', 'May 2017 - Nov 2017', 'Singapore'],
   ['Web Developer', 'NEX', 'https://www.nexlabs.co/', 'Jan 2016 - Feb 2017', 'Yangon, Myanmar'],
   ['Web Developer', 'Creative Web Studio', 'https://www.creative-webstudio.com/', 'Jun 2012 - Nov 2015', 'Yangon, Myanmar'],
@@ -28,11 +28,11 @@ const experiences = [
 
 const responsibilities = {
   Numinix: [
-    'Develop and maintain responsive frontend features for production e-commerce applications using JavaScript, HTML5, CSS3, and PHP.',
-    'Implement interactive checkout flows, forms, and customer-facing UI features.',
-    'Improve frontend performance through lazy loading, image optimization, and asset minification.',
-    'Resolve frontend bugs, browser compatibility issues, and production problems.',
-    'Manage Git workflows, test changes in staging, and support production deployments with designers, QA, and stakeholders.',
+    'Developed and maintained responsive frontend features for production e-commerce applications using JavaScript, HTML5, CSS3, and PHP.',
+    'Implemented interactive checkout flows, forms, and customer-facing UI features.',
+    'Improved frontend performance through lazy loading, image optimization, and asset minification.',
+    'Resolved frontend bugs, browser compatibility issues, and production problems.',
+    'Managed Git workflows, tested changes in staging, and supported production deployments with designers, QA, and stakeholders.',
   ],
   'UrbanFlowers and Tabacfree': [
     'Managed and maintained WordPress and WooCommerce e-commerce websites.',
@@ -95,7 +95,7 @@ function DownloadCV({ secondary = false, compact = false, className = '' }) {
     ? 'min-h-[38px] gap-[6px] px-2 py-2 text-xs tiny:gap-3 tiny:px-3 tablet:min-h-[42px] tablet:px-[18px] tablet:py-[9px] tablet:text-sm'
     : buttonSize;
   return (
-    <a className={`${variant} ${size} ${className}`} href={resumeUrl} download="Kyi_Phyu_Khant_CV.pdf">
+    <a className={`${variant} ${size} ${className}`} href={resumeUrl} download="Kyi_Phyu_Khant_Frontend_Engineer.pdf">
       <Icon name="fas fa-download" className="text-[17px]" />
       Download CV
     </a>
@@ -166,8 +166,8 @@ function Hero() {
       <div className={`${contentWidth} py-[52px] tablet:min-h-[430px] tablet:pt-[76px] tablet:pb-[78px] wide:py-[84px]`}>
         <p className="mb-3 text-xs font-semibold text-[#59647d] uppercase">Web Development</p>
         <h1 className="max-w-[620px] text-[34px] leading-[1.12] font-bold tiny:text-[40px] tablet:max-w-[500px] tablet:text-[46px] desktop:max-w-[620px] desktop:text-[52px]">Kyi Phyu Khant</h1>
-        <p className="mt-2 max-w-[340px] text-xl leading-[1.4] font-semibold text-muted tablet:max-w-[480px] tablet:text-[22px] desktop:max-w-[600px] desktop:text-2xl">Web Engineer</p>
-        <p className="mt-[10px] max-w-[330px] text-[15px] leading-[1.5] tablet:max-w-[430px] tablet:text-[17px]">Building clean, responsive, and user-friendly web applications.</p>
+        <p className="mt-2 max-w-[340px] text-xl leading-[1.4] font-semibold text-muted tablet:max-w-[480px] tablet:text-[22px] desktop:max-w-[600px] desktop:text-2xl">Frontend Engineer</p>
+        <p className="mt-[10px] max-w-[330px] text-[15px] leading-[1.5] tablet:max-w-[430px] tablet:text-[17px]">Building responsive web applications with JavaScript, React, and Vue.js.</p>
         <div className="hero-actions mt-6 flex flex-wrap gap-3 tablet:gap-4">
           <a className={`${primaryButton} max-tablet:px-4 max-tablet:text-[13px]`} href="#contact"><Icon name="far fa-envelope" className="text-[17px]" />Contact Me</a>
 
@@ -180,13 +180,13 @@ function Hero() {
 function About() {
   return <section id="about" className={sectionSpacing}><div className={`${contentWidth} grid items-center gap-7 tablet:grid-cols-[1.2fr_1fr] tablet:gap-8 desktop:gap-[52px]`}>
     <div><SectionHeading label="About">About Me</SectionHeading>
-      <p className="text-[15px] leading-[1.65] text-[#424b60] tablet:text-base">A web developer with 9+ years of experience building web applications and responsive interfaces. I work with JavaScript, React, Vue.js, and REST APIs to turn designs into reusable, production-ready UI. I enjoy solving complex issues, improving frontend performance, and collaborating with designers, QA engineers, clients, and international teams.</p>
+      <p className="text-[15px] leading-[1.65] text-[#424b60] tablet:text-base">A frontend developer with 9+ years of experience building web applications and responsive interfaces. I work with JavaScript (ES6+), React, Vue.js, and REST APIs to turn designs into reusable, production-ready UI. I enjoy solving complex issues, improving frontend performance, and collaborating with designers, QA engineers, clients, and international teams.</p>
     </div>
     <dl className="grid gap-[18px] border-t border-line pt-6 tablet:gap-5 tablet:border-t-0 tablet:border-l tablet:pt-0 tablet:pl-7 desktop:pl-[42px] [&>div]:grid [&>div]:grid-cols-[28px_1fr] [&>div]:gap-x-5 [&_i]:row-span-2 [&_i]:self-center [&_i]:text-center [&_i]:text-[22px] [&_dt]:text-sm [&_dt]:font-medium [&_dd]:text-[13px] [&_dd]:text-muted">
       <div><Icon name="fas fa-map-marker-alt" /><dt>Tokyo, Japan</dt><dd>Currently based in Tokyo</dd></div>
-      <div><Icon name="fas fa-briefcase" /><dt>Senior Full-Stack Web Developer</dt><dd>Currently at Numinix</dd></div>
+      <div><Icon name="fas fa-briefcase" /><dt>Frontend Engineer</dt><dd>9+ years of web development experience</dd></div>
       <div><Icon name="fas fa-laptop-code" /><dt>Frontend, CMS & E-commerce</dt><dd>Responsive web experiences</dd></div>
-      <div><Icon name="fas fa-graduation-cap" /><dt>Information Technology</dt><dd>Bachelor's degree</dd></div>
+      <div><Icon name="fas fa-graduation-cap" /><dt>Information Technology</dt><dd>Bachelor of Engineering (B.E.)</dd></div>
     </dl>
   </div></section>;
 }
